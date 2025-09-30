@@ -1,6 +1,6 @@
 # SmartFinance AI 💰
 
-A full-stack personal finance management app with analytics & AI-based savings tips.  
+A full-stack personal finance management Web with analytics & AI-based savings tips.  
 Track income and expenses, visualize spending trends, and get personalized recommendations for better financial planning.
 
 ---
